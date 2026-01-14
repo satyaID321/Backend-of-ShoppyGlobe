@@ -1,0 +1,4 @@
+
+Thunder Client is not working as it is showing your limit exceeded
+
+Warning: You have exceeded the limits supported in the free version. Upgrade to the paid version or check the logs for more details.
